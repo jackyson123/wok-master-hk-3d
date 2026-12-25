@@ -50,7 +50,6 @@ async function autopilot(page, maxSeconds = 90) {
     const api = window.__wok;
     const dt = 1 / 60;
     const chunk = 4;
-    let steps = 0;
     let t = 0;
     while (t < limit) {
       const s = api.getState();
@@ -76,7 +75,6 @@ async function autopilot(page, maxSeconds = 90) {
       if (s.heat >= 0.62 && s.heat < 0.85 && s.pieces.ready === s.pieces.total) api.toss();
       else if (s.heat >= 0.92 && s.pieces.ready >= s.pieces.total * 0.7) api.toss();
       api.stepFrames(chunk, dt);
-      steps += 1;
       t += chunk * dt;
     }
     const s = api.getState();
