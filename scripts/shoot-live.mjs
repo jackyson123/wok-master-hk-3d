@@ -135,6 +135,8 @@ for (const t of TARGETS) {
   });
   await page.waitForTimeout(200);
   await shot(page, `${OUT}/wok-master-hk-3d-${t.name}-play.png`);
+  // the screenshot takes a moment while the burner keeps heating — put the heat back in the golden zone
+  await page.evaluate(() => window.__wok.forceHeat(0.66));
 
   const pt = await page.evaluate(() => {
     const s = window.__wok.getState();
