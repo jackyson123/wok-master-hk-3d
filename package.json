@@ -1,0 +1,57 @@
+{
+  "name": "wok-master-hk-3d",
+  "version": "1.0.0",
+  "private": true,
+  "description": "香港大牌檔・鑊氣神廚 3D · Wok Master HK 3D — a cel-shaded 3D Hong Kong dai pai dong wok-tossing arcade game: toss the wok, catch flying fried rice, beef ho fun and typhoon-shelter crab, work the golden heat zone and trigger Wok Hei Fever. Built with Next.js 15, React 19, TypeScript, Tailwind CSS, Three.js and Web Audio.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "next": "15.5.29",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "^22.12.0",
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.1",
+    "@types/three": "0.187.0",
+    "eslint": "9.39.1",
+    "eslint-config-next": "15.5.29",
+    "tailwindcss": "4.3.5",
+    "typescript": "5.9.3",
+    "vitest": "^5.1.2"
+  },
+  "overrides": {
+    "postcss": "8.5.34"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "keywords": [
+    "daipaidong",
+    "大牌檔",
+    "wok",
+    "鑊氣",
+    "hong-kong",
+    "香港",
+    "threejs",
+    "nextjs",
+    "game",
+    "3d",
+    "arcade",
+    "web-audio",
+    "typescript"
+  ]
+}
